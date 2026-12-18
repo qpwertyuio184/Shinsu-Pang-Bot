@@ -22,14 +22,14 @@
 Python 3과 필요한 패키지를 설치합니다
 
 ```bash
-pip install -r requirements.txt
+py -3.13 -m pip install -r requirements.txt
 ```
 
 필요한 패키지는 numpy opencv-python mss Pillow pywin32 easyocr입니다
 EasyOCR만 따로 설치해야 한다면 아래처럼 실행하면 됩니다
 
 ```bash
-pip install easyocr
+py -3.13 -m pip install easyocr
 ```
 
 ## 보드와 피버 영역 맞추기
@@ -37,9 +37,9 @@ pip install easyocr
 게임을 켜고 아래 스크립트를 각각 실행합니다
 
 ```bash
-python calibrate_board.py
-python calibrate_fever.py
-python calibrate_moves.py
+py -3.13 calibrate_board.py
+py -3.13 calibrate_fever.py
+py -3.13 calibrate_moves.py
 ```
 
 각 스크립트는 화면을 멈춘 채로 보여주고 마우스로 영역을 선택하게 합니다
@@ -50,7 +50,7 @@ python calibrate_moves.py
 세 도구를 한 번에 실행하려면 아래 명령도 사용할 수 있습니다
 
 ```bash
-python calibrate.py
+py -3.13 calibrate.py
 ```
 
 선택한 영역은 실행 폴더의 `config.json`에 저장됩니다
@@ -61,7 +61,7 @@ python calibrate.py
 안정된 보드 화면에서 템플릿을 캡처합니다
 
 ```bash
-python capture_templates.py
+py -3.13 capture_templates.py
 ```
 
 숫자 키를 누른 채로 대표 칸을 클릭하면 `templates` 폴더에 PNG가 저장됩니다
@@ -90,7 +90,7 @@ Shift+7을 누르면 가로 줄 Ctrl+7을 누르면 세로 줄로 저장됩니�
 게임 창을 켜 둔 상태에서 아래 명령을 실행합니다
 
 ```bash
-python guide.py
+py -3.13 guide.py
 ```
 
 Windows에서는 `run.bat`을 더블클릭해도 됩니다

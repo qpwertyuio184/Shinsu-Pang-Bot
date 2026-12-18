@@ -2,6 +2,6 @@
 if exist ".venv313\Scripts\python.exe" (
 	".venv313\Scripts\python.exe" "guide.py"
 ) else (
-	python "guide.py"
+	py -3.13 "guide.py"
 )
 PAUSE
